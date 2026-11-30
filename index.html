@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia Digital | Creative Digital Marketing & Persuasive Offer Studio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Aesthetic: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        // Palet Warna Hitam, Putih, Pink, dan Biru Laut
+                        obsidian: {
+                            800: '#18181b',
+                            900: '#0f1115',
+                            950: '#07080a',
+                        },
+                        ocean: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bae0fd',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#075985',
+                            800: '#0c4a6e',
+                            900: '#082f49',
+                        },
+                        blush: {
+                            50: '#fdf2f8',
+                            100: '#fce7f3',
+                            200: '#fbcfe8',
+                            400: '#f472b6',
+                            500: '#ec4899',
+                            600: '#db2777',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Skrip Anti-Flash Tema -->
+    <script>
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+    <style>
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 4.5s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: floatSlow 5s ease-in-out 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="font-sans text-obsidian-900 dark:text-white bg-white dark:bg-obsidian-950 antialiased selection:bg-blush-500 selection:text-white transition-colors duration-300 overflow-x-hidden">
+
+    <!-- Top Info Bar (Alamat Kantor, Gmail & WhatsApp Terhubung) -->
+    <div class="bg-obsidian-950 text-white text-[11px] sm:text-xs py-2.5 px-4 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
+                <span class="flex items-center gap-1.5 text-ocean-200">
+                    <i class="fa-solid fa-location-dot text-blush-400"></i>
+                    <span>Kantor: <strong class="text-white font-semibold">Sunggal, Medan, Tahibonar</strong></span>
+                </span>
+                <span class="hidden md:inline text-white/30">|</span>
+                <a href="mailto:erikasimbolon455@gmail.com" class="flex items-center gap-1.5 text-white/80 hover:text-blush-400 transition">
+                    <i class="fa-solid fa-envelope text-blush-400"></i>
+                    <span>erikasimbolon455@gmail.com</span>
+                </a>
+            </div>
+            <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20strategi%20pemasaran%20digital%20untuk%20bisnis%20saya." target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 text-blush-300 hover:text-white font-semibold transition">
+                <i class="fa-brands fa-whatsapp text-sm text-blush-400"></i>
+                <span>Konsultasi WA: 0821-7808-5543</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Navigasi Utama -->
+    <header class="sticky top-0 z-40 bg-white/95 dark:bg-obsidian-950/95 backdrop-blur-md border-b border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-ocean-700 to-blush-500 flex items-center justify-center text-white font-bold text-lg shadow-md shadow-ocean-600/20 group-hover:scale-105 transition">
+                    <i class="fa-solid fa-bullhorn -rotate-12"></i>
+                </div>
+                <div>
+                    <span class="font-extrabold text-xl tracking-tight text-obsidian-950 dark:text-white block leading-none">
+                        Aurelia<span class="text-ocean-600 dark:text-ocean-200">Digital</span>
+                    </span>
+                    <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-blush-600 dark:text-blush-400">Growth & Strategy</span>
+                </div>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-obsidian-800 dark:text-slate-300">
+                <a href="#strategi-pesan" class="hover:text-ocean-600 dark:hover:text-blush-400 transition">Strategi Penawaran</a>
+                <a href="#layanan-lengkap" class="hover:text-ocean-600 dark:hover:text-blush-400 transition">Layanan Pelanggan</a>
+                <a href="#paket-harga" class="hover:text-ocean-600 dark:hover:text-blush-400 transition">Paket & Harga</a>
+                <a href="#pembayaran" class="hover:text-ocean-600 dark:hover:text-blush-400 transition">Pembayaran Online</a>
+                <a href="#kalkulator" class="hover:text-ocean-600 dark:hover:text-blush-400 transition">Simulasi ROI</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button id="themeToggle" type="button" aria-label="Ganti Mode Terang atau Gelap"
+                    class="w-10 h-10 rounded-xl border border-slate-200 dark:border-white/15 bg-slate-50 dark:bg-obsidian-900 text-obsidian-900 dark:text-blush-400 hover:border-blush-400 flex items-center justify-center transition">
+                    <i class="fa-solid fa-sun hidden dark:inline text-sm"></i>
+                    <i class="fa-solid fa-moon inline dark:hidden text-sm"></i>
+                </button>
+
+                <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20tertarik%20dengan%20layanan%20pemasaran%20digital." target="_blank" rel="noopener noreferrer"
+                    class="hidden sm:inline-flex items-center gap-2 bg-ocean-700 hover:bg-ocean-800 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-ocean-700/20 transition">
+                    <i class="fa-brands fa-whatsapp text-base text-blush-300"></i>
+                    <span>Chat WhatsApp</span>
+                </a>
+
+                <a href="#konsultasi" class="bg-blush-500 hover:bg-blush-600 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-md shadow-blush-500/25 transition">
+                    Mulai Sekarang
+                </a>
+
+                <!-- Tombol Menu Mobile -->
+                <button id="mobileMenuBtn" type="button" aria-label="Buka Menu"
+                    class="lg:hidden w-10 h-10 rounded-xl border border-slate-200 dark:border-white/15 flex items-center justify-center text-obsidian-900 dark:text-white">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dropdown Menu Mobile -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white dark:bg-obsidian-950 border-t border-slate-200 dark:border-white/10 px-4 py-4 space-y-2.5 text-sm font-semibold">
+            <a href="#strategi-pesan" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Strategi Penawaran & Pesan</a>
+            <a href="#layanan-lengkap" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Layanan Pelanggan Lengkap</a>
+            <a href="#paket-harga" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Paket & Harga</a>
+            <a href="#pembayaran" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Pembayaran Online (DANA & ShopeePay)</a>
+            <a href="#kalkulator" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Simulasi ROI</a>
+            <a href="#kontak-kantor" class="block py-2 text-obsidian-900 dark:text-white hover:text-blush-500">Alamat Kantor & Kontak</a>
+        </div>
+    </header>
+
+    <!-- Hero Section: Offer and Message Development Concept -->
+    <section class="relative overflow-hidden pt-12 pb-16 lg:pt-20 lg:pb-24 bg-gradient-to-br from-white via-ocean-50/70 to-blush-50/70 dark:from-obsidian-950 dark:via-ocean-900/20 dark:to-obsidian-900 transition-colors duration-300">
+        <!-- Dekorasi Cahaya Biru Laut & Pink -->
+        <div class="absolute -top-24 -right-24 w-80 h-80 bg-blush-400/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-96 h-96 bg-ocean-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Teks Utama -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white dark:bg-obsidian-900 border border-ocean-200 dark:border-ocean-700/60 shadow-sm text-xs font-bold text-ocean-700 dark:text-ocean-200">
+                        <span class="w-2 h-2 rounded-full bg-blush-500 animate-ping"></span>
+                        <span>Persuasive Offer & Digital Marketing Studio</span>
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-[3.2rem] font-extrabold text-obsidian-950 dark:text-white leading-[1.15] tracking-tight">
+                        Ubah Minat Audiens Menjadi <span class="font-serif italic text-ocean-600 dark:text-ocean-200">Tindakan Nyata</span> &amp; <span class="text-blush-500">Penjualan.</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-obsidian-800/80 dark:text-slate-300 leading-relaxed">
+                        Kami merancang <strong class="text-obsidian-950 dark:text-white">penawaran yang memikat (Compelling Offer)</strong> dan <strong class="text-ocean-700 dark:text-ocean-200">pesan pemasaran persuasif</strong> yang menonjolkan manfaat nyata produk Anda—didukung iklan digital terukur agar bisnis unggul dari kompetitor.
+                    </p>
+
+                    <!-- Poin Utama Konsep Offer & Message -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                        <div class="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-obsidian-900 dark:text-slate-200 bg-white/80 dark:bg-obsidian-900/80 p-3 rounded-xl border border-slate-200/80 dark:border-white/10">
+                            <i class="fa-solid fa-wand-magic-sparkles text-blush-500"></i>
+                            <span>Fokus Manfaat, Bukan Sekadar Fitur</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-obsidian-900 dark:text-slate-200 bg-white/80 dark:bg-obsidian-900/80 p-3 rounded-xl border border-slate-200/80 dark:border-white/10">
+                            <i class="fa-solid fa-bullseye text-ocean-600 dark:text-ocean-400"></i>
+                            <span>Unique Value Proposition Tajam</span>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Aksi -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+                        <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20strategi%20penawaran%20%26%20pemasaran%20digital." target="_blank" rel="noopener noreferrer"
+                            class="bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 hover:bg-ocean-800 dark:hover:bg-blush-100 font-bold px-6 py-4 rounded-2xl shadow-lg flex items-center justify-center gap-2.5 text-sm sm:text-base transition transform hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl text-blush-400 dark:text-blush-600"></i>
+                            <span>Konsultasi via WhatsApp</span>
+                        </a>
+                        <a href="#layanan-lengkap"
+                            class="bg-white dark:bg-obsidian-900 text-ocean-700 dark:text-white border-2 border-ocean-600/30 dark:border-white/15 hover:border-blush-500 font-bold px-6 py-4 rounded-2xl flex items-center justify-center gap-2 text-sm sm:text-base transition">
+                            <span>Lihat Semua Layanan</span>
+                            <i class="fa-solid fa-arrow-down text-xs text-blush-500"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ilustrasi Visual Kreatif (Terinspirasi dari Megafon & Pesan Persuasif) -->
+                <div class="lg:col-span-6">
+                    <div class="relative mx-auto max-w-lg">
+                        <!-- Kartu Ilustrasi Utama Berwarna Biru Laut & Pink -->
+                        <div class="rounded-[2rem] bg-gradient-to-br from-ocean-700 via-ocean-800 to-obsidian-950 p-6 sm:p-8 text-white shadow-2xl border border-ocean-500/30 relative overflow-hidden">
+                            <!-- Ornamen Bintang & Cahaya -->
+                            <div class="absolute top-6 right-8 text-blush-400 text-lg animate-pulse"><i class="fa-solid fa-sparkles"></i></div>
+                            <div class="absolute bottom-10 left-6 text-ocean-200/40 text-2xl"><i class="fa-solid fa-star"></i></div>
+
+                            <!-- Gelembung Pesan 1 (Hook) -->
+                            <div class="flex justify-start mb-4 animate-float-slow">
+                                <div class="bg-white text-obsidian-950 px-4 py-2.5 rounded-2xl rounded-bl-none shadow-lg max-w-[230px]">
+                                    <span class="text-[10px] font-extrabold uppercase tracking-wider text-blush-600 block">1. Hook &amp; Resonansi</span>
+                                    <p class="text-xs sm:text-sm font-bold mt-0.5">"Solusi tepat yang menjawab kebutuhan pelanggan Anda!"</p>
+                                </div>
+                            </div>
+
+                            <!-- Visual Megafon & Pesan Penawaran Utama -->
+                            <div class="grid grid-cols-12 gap-3 items-center my-4">
+                                <div class="col-span-5 flex justify-center">
+                                    <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-tr from-blush-500 to-blush-400 flex items-center justify-center shadow-xl shadow-blush-500/30 transform -rotate-12">
+                                        <i class="fa-solid fa-bullhorn text-4xl sm:text-5xl text-white"></i>
+                                    </div>
+                                </div>
+                                <div class="col-span-7 animate-float-delayed">
+                                    <div class="bg-blush-500 text-white p-4 sm:p-5 rounded-2xl rounded-br-none shadow-xl border border-blush-300/40">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-widest text-blush-100 block">2. Compelling Offer</span>
+                                        <p class="font-serif italic text-base sm:text-lg font-bold leading-snug mt-1">
+                                            "Penawaran Jelas, Bernilai Tinggi &amp; Sulit Ditolak!"
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Gelembung Pesan 3 (Call To Action) -->
+                            <div class="flex justify-between items-end gap-3 mt-4 pt-4 border-t border-white/15">
+                                <div class="bg-ocean-900/90 border border-ocean-400/30 px-3.5 py-2.5 rounded-xl">
+                                    <span class="text-[10px] text-ocean-200 uppercase font-bold block">Brand Consistency</span>
+                                    <span class="text-xs font-semibold text-white">Selaras di Google, IG &amp; Website</span>
+                                </div>
+                                <div class="bg-white text-obsidian-950 px-4 py-2.5 rounded-2xl rounded-tr-none shadow-md text-right">
+                                    <span class="text-[10px] font-extrabold text-ocean-600 uppercase block">3. Clear CTA</span>
+                                    <span class="text-xs font-extrabold">Klik &amp; Closing Sekarang!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: 4 Pilar Offer & Message Development -->
+    <section id="strategi-pesan" class="py-16 lg:py-20 bg-white dark:bg-obsidian-900 border-y border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-blush-600 dark:text-blush-400 font-extrabold text-xs uppercase tracking-[0.2em]">Fondasi Pemasaran Efektif</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-obsidian-950 dark:text-white mt-2">
+                    Strategi <span class="font-serif italic text-ocean-600 dark:text-ocean-200">Offer &amp; Message Development</span>
+                </h2>
+                <p class="text-obsidian-800/75 dark:text-slate-300 mt-3 text-sm sm:text-base leading-relaxed">
+                    Merancang penawaran yang memikat dan pesan yang berdampak adalah kunci utama mengubah ketertarikan audiens menjadi tindakan pembelian.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Pilar 1 -->
+                <div class="p-6 rounded-3xl bg-ocean-50/70 dark:bg-obsidian-950 border border-ocean-200/70 dark:border-ocean-800/60 hover:border-blush-400 transition group">
+                    <div class="w-12 h-12 rounded-2xl bg-ocean-600 text-white flex items-center justify-center text-lg font-bold mb-5 group-hover:bg-blush-500 transition">
+                        <i class="fa-solid fa-gift"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-obsidian-950 dark:text-white mb-2">Compelling Offer</h3>
+                    <p class="text-xs sm:text-sm text-obsidian-800/80 dark:text-slate-300 leading-relaxed">
+                        Menyusun penawaran dan insentif yang jelas agar calon pelanggan memiliki alasan kuat untuk segera berinteraksi dengan brand Anda.
+                    </p>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="p-6 rounded-3xl bg-blush-50/70 dark:bg-obsidian-950 border border-blush-200/70 dark:border-blush-500/30 hover:border-ocean-500 transition group">
+                    <div class="w-12 h-12 rounded-2xl bg-blush-500 text-white flex items-center justify-center text-lg font-bold mb-5 group-hover:bg-ocean-600 transition">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-obsidian-950 dark:text-white mb-2">Benefits Over Features</h3>
+                    <p class="text-xs sm:text-sm text-obsidian-800/80 dark:text-slate-300 leading-relaxed">
+                        Berfokus pada solusi nyata atas masalah pelanggan dan bagaimana produk meningkatkan kualitas hidup mereka, bukan sekadar daftar spesifikasi.
+                    </p>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="p-6 rounded-3xl bg-ocean-50/70 dark:bg-obsidian-950 border border-ocean-200/70 dark:border-ocean-800/60 hover:border-blush-400 transition group">
+                    <div class="w-12 h-12 rounded-2xl bg-obsidian-950 dark:bg-ocean-600 text-white flex items-center justify-center text-lg font-bold mb-5 group-hover:bg-blush-500 transition">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-obsidian-950 dark:text-white mb-2">Unique Value Proposition</h3>
+                    <p class="text-xs sm:text-sm text-obsidian-800/80 dark:text-slate-300 leading-relaxed">
+                        Menonjolkan keunikan nilai bisnis Anda yang membedakan brand secara tegas dari para kompetitor di pasar digital.
+                    </p>
+                </div>
+
+                <!-- Pilar 4 -->
+                <div class="p-6 rounded-3xl bg-blush-50/70 dark:bg-obsidian-950 border border-blush-200/70 dark:border-blush-500/30 hover:border-ocean-500 transition group">
+                    <div class="w-12 h-12 rounded-2xl bg-ocean-700 text-white flex items-center justify-center text-lg font-bold mb-5 group-hover:bg-blush-500 transition">
+                        <i class="fa-solid fa-feather-pointed"></i>
+                    </div>
+                    <h3 class="text-lg font-extrabold text-obsidian-950 dark:text-white mb-2">Storytelling &amp; Clear CTA</h3>
+                    <p class="text-xs sm:text-sm text-obsidian-800/80 dark:text-slate-300 leading-relaxed">
+                        Memadukan bahasa persuasif, alur cerita yang menyentuh emosi, konsistensi brand, dan ajakan bertindak (CTA) yang tegas tanpa ambiguitas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Layanan Lengkap yang Dibutuhkan Pelanggan -->
+    <section id="layanan-lengkap" class="py-16 lg:py-24 bg-slate-50/80 dark:bg-obsidian-950 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-ocean-600 dark:text-ocean-200 font-extrabold text-xs uppercase tracking-[0.2em]">Layanan Terpadu</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-obsidian-950 dark:text-white mt-2">
+                        Solusi Lengkap Kebutuhan <span class="font-serif italic text-blush-500">Digital Bisnis Anda</span>
+                    </h2>
+                </div>
+                <p class="text-sm text-obsidian-800/75 dark:text-slate-300 max-w-md">
+                    Mulai dari pembuatan halaman penawaran, riset pesan iklan, hingga manajemen kampanye berbayar yang mendatangkan pelanggan setiap hari.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Layanan 1 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-ocean-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-ocean-100 dark:bg-ocean-900/60 text-ocean-700 dark:text-ocean-200 flex items-center justify-center text-xl">
+                                <i class="fa-brands fa-google"></i>
+                            </div>
+                            <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-blush-100 dark:bg-blush-500/20 text-blush-600 dark:text-blush-300">Terlaris</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">Manajemen Google Ads (SEM)</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Menempatkan bisnis Anda di halaman pertama pencarian Google tepat saat calon pembeli mencari produk/jasa Anda.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Riset Kata Kunci Siap Beli &amp; Negative Keywords</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Penulisan Ad Copy Persuasif (High CTR)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Pelacakan Konversi WhatsApp &amp; Formulir</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20tanya%20layanan%20Manajemen%20Google%20Ads." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-ocean-50 dark:bg-obsidian-800 hover:bg-ocean-600 hover:text-white text-ocean-700 dark:text-ocean-200 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 2 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-blush-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-blush-100 dark:bg-blush-500/20 text-blush-600 dark:text-blush-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-window-maximize"></i>
+                            </div>
+                            <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-ocean-100 dark:bg-ocean-900/60 text-ocean-700 dark:text-ocean-200">High Conversion</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">Pembuatan Landing Page CRO</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Desain halaman penjualan aesthetic, responsif di HP, dan disusun khusus untuk mengubah pengunjung iklan menjadi pembeli.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Struktur Copywriting Offer &amp; Value Proposition</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Desain Aesthetic &amp; Mobile-First Responsive</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Integrasi Langsung Tombol WhatsApp &amp; Pembayaran</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20pesan%20pembuatan%20Landing%20Page." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-blush-50 dark:bg-obsidian-800 hover:bg-blush-500 hover:text-white text-blush-600 dark:text-blush-300 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 3 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-ocean-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 flex items-center justify-center text-xl">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <span class="text-[11px] font-bold px-3 py-1 rounded-full bg-slate-100 dark:bg-white/10 text-obsidian-800 dark:text-slate-300">Social Ads</span>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">Instagram &amp; TikTok Ads</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Menjangkau audiens potensial melalui konten visual kreatif dan penargetan minat (interest &amp; lookalike) yang akurat.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Konsep Hook Video &amp; Visual Iklan Menarik</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Retargeting Pengunjung yang Belum Closing</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Optimasi Biaya per Pesan (Cost per Lead)</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20tertarik%20layanan%20Instagram%20%26%20TikTok%20Ads." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-ocean-50 dark:bg-obsidian-800 hover:bg-ocean-600 hover:text-white text-ocean-700 dark:text-ocean-200 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 4 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-blush-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-blush-100 dark:bg-blush-500/20 text-blush-600 dark:text-blush-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-pen-nib"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">Persuasive Copywriting &amp; Branding</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Merumuskan pesan penjualan, storytelling produk, dan identitas komunikasi brand yang konsisten di seluruh saluran.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Penyusunan Penawaran Promo &amp; Bundling</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Script Follow-Up WhatsApp Customer Service</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Caption Sosial Media Berbasis Storytelling</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20Copywriting%20%26%20Branding." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-blush-50 dark:bg-obsidian-800 hover:bg-blush-500 hover:text-white text-blush-600 dark:text-blush-300 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 5 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-ocean-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-ocean-100 dark:bg-ocean-900/60 text-ocean-700 dark:text-ocean-200 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">Social Media Management</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Pengelolaan konten feed &amp; reels secara rutin dengan desain aesthetic agar akun bisnis terlihat profesional dan dipercaya.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Perencanaan Kalender Konten Bulanan</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Desain Grafis Feed, Carousel &amp; Video Reels</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-ocean-600 dark:text-blush-400"></i> Analisis Insight &amp; Pertumbuhan Audiens</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20tertarik%20layanan%20Social%20Media%20Management." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-ocean-50 dark:bg-obsidian-800 hover:bg-ocean-600 hover:text-white text-ocean-700 dark:text-ocean-200 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+
+                <!-- Layanan 6 -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-7 border border-slate-200/90 dark:border-white/10 shadow-sm hover:shadow-xl hover:border-blush-500 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-12 h-12 rounded-2xl bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-extrabold text-obsidian-950 dark:text-white mb-2">SEO &amp; Optimasi Google Bisnis</h3>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 leading-relaxed mb-5">
+                            Membantu bisnis lokal maupun nasional mudah ditemukan di Google Maps dan pencarian organik jangka panjang.
+                        </p>
+                        <ul class="space-y-2 text-xs font-medium text-obsidian-800 dark:text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Optimasi Profil Google Bisnisku (Local SEO)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Riset Artikel SEO &amp; Struktur On-Page</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-blush-500"></i> Audit Kecepatan &amp; Kesehatan Website</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20SEO%20%26%20Google%20Bisnis." target="_blank" rel="noopener noreferrer"
+                        class="w-full py-3 rounded-xl bg-blush-50 dark:bg-obsidian-800 hover:bg-blush-500 hover:text-white text-blush-600 dark:text-blush-300 font-bold text-xs text-center transition">
+                        Pesan Layanan Ini &rarr;
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Paket & Harga Layanan -->
+    <section id="paket-harga" class="py-16 lg:py-20 bg-white dark:bg-obsidian-900 border-t border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-blush-600 dark:text-blush-400 font-extrabold text-xs uppercase tracking-[0.2em]">Investasi Terukur</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-obsidian-950 dark:text-white mt-2">
+                    Pilih Paket Sesuai Target <span class="font-serif italic text-ocean-600 dark:text-ocean-200">Pertumbuhan Bisnis</span>
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+                <!-- Paket Starter -->
+                <div class="rounded-3xl p-7 sm:p-8 bg-slate-50 dark:bg-obsidian-950 border border-slate-200 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-ocean-600 dark:text-ocean-200">Starter UMKM</span>
+                        <h3 class="text-2xl font-extrabold text-obsidian-950 dark:text-white mt-1">Landing Page &amp; Offer</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-3xl font-extrabold text-obsidian-950 dark:text-white">Rp 1.250.000</span>
+                            <span class="text-xs text-slate-500">/ sekali bayar</span>
+                        </div>
+                        <p class="text-xs text-obsidian-800/75 dark:text-slate-400 mt-2">Cocok untuk bisnis yang ingin langsung memiliki halaman penawaran siap iklan.</p>
+                        <ul class="mt-6 space-y-3 text-xs sm:text-sm text-obsidian-800 dark:text-slate-300 border-t border-slate-200 dark:border-white/10 pt-6">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> 1 Halaman Landing Page Custom Aesthetic</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> Copywriting Penawaran &amp; Value Proposition</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> Terhubung Langsung ke WhatsApp &amp; Email</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> Siap Pelacakan UTM Google Ads</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20memesan%20Paket%20Starter%20UMKM%20(Rp%201.250.000)." target="_blank" rel="noopener noreferrer"
+                        class="mt-8 w-full py-3.5 rounded-2xl bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 hover:bg-ocean-700 dark:hover:bg-ocean-200 font-bold text-sm text-center transition">
+                        Pilih Paket Starter
+                    </a>
+                </div>
+
+                <!-- Paket Growth (Unggulan) -->
+                <div class="rounded-3xl p-7 sm:p-8 bg-gradient-to-b from-ocean-800 to-obsidian-950 text-white border-2 border-blush-400 shadow-2xl relative flex flex-col justify-between">
+                    <div class="absolute -top-3.5 right-6 bg-blush-500 text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow">
+                        Paling Direkomendasikan
+                    </div>
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-blush-300">Growth Campaign</span>
+                        <h3 class="text-2xl font-extrabold text-white mt-1">Google Ads + Landing Page</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-3xl font-extrabold text-white">Rp 2.750.000</span>
+                            <span class="text-xs text-ocean-200">/ bulan</span>
+                        </div>
+                        <p class="text-xs text-ocean-100/80 mt-2">Paket lengkap untuk mendatangkan calon pembeli tertarget lewat Google Ads.</p>
+                        <ul class="mt-6 space-y-3 text-xs sm:text-sm text-white/90 border-t border-white/15 pt-6">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blush-400"></i> Gratis Pembuatan 1 Landing Page CRO</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blush-400"></i> Setup &amp; Optimasi Kampanye Google Ads</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blush-400"></i> Riset High-Intent &amp; Negative Keywords</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-blush-400"></i> Laporan Performa Mingguan &amp; Evaluasi ROI</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20memesan%20Paket%20Growth%20Campaign%20(Rp%202.750.000)." target="_blank" rel="noopener noreferrer"
+                        class="mt-8 w-full py-3.5 rounded-2xl bg-blush-500 hover:bg-blush-600 text-white font-bold text-sm text-center shadow-lg shadow-blush-500/30 transition">
+                        Pilih Paket Growth
+                    </a>
+                </div>
+
+                <!-- Paket Scale Up -->
+                <div class="rounded-3xl p-7 sm:p-8 bg-slate-50 dark:bg-obsidian-950 border border-slate-200 dark:border-white/10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-blush-600 dark:text-blush-400">Full Funnel Scale</span>
+                        <h3 class="text-2xl font-extrabold text-obsidian-950 dark:text-white mt-1">Omnichannel Marketing</h3>
+                        <div class="mt-4 flex items-baseline gap-1">
+                            <span class="text-3xl font-extrabold text-obsidian-950 dark:text-white">Rp 4.900.000</span>
+                            <span class="text-xs text-slate-500">/ bulan</span>
+                        </div>
+                        <p class="text-xs text-obsidian-800/75 dark:text-slate-400 mt-2">Dominasi pasar melalui Google Ads, Meta Ads, dan konten media sosial rutin.</p>
+                        <ul class="mt-6 space-y-3 text-xs sm:text-sm text-obsidian-800 dark:text-slate-300 border-t border-slate-200 dark:border-white/10 pt-6">
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> Google Search Ads + Instagram &amp; TikTok Ads</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> 15 Desain Konten Feed / Reels Aesthetic</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> A/B Testing Penawaran &amp; Retargeting</li>
+                            <li class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-ocean-600"></i> Prioritas Konsultasi &amp; Kunjungan Kantor</li>
+                        </ul>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20memesan%20Paket%20Omnichannel%20Marketing%20(Rp%204.900.000)." target="_blank" rel="noopener noreferrer"
+                        class="mt-8 w-full py-3.5 rounded-2xl bg-ocean-700 hover:bg-ocean-800 text-white font-bold text-sm text-center transition">
+                        Pilih Paket Scale Up
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Metode Pembayaran Online (DANA & ShopeePay a.n. Erika) -->
+    <section id="pembayaran" class="py-16 bg-gradient-to-br from-ocean-50 via-white to-blush-50 dark:from-obsidian-950 dark:via-obsidian-900 dark:to-ocean-900/20 border-t border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-ocean-600 dark:text-ocean-200 font-extrabold text-xs uppercase tracking-[0.2em]">Transaksi Mudah &amp; Cepat</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-obsidian-950 dark:text-white mt-2">
+                    Metode Pembayaran <span class="font-serif italic text-blush-500">Online Resmi</span>
+                </h2>
+                <p class="text-xs sm:text-sm text-obsidian-800/75 dark:text-slate-300 mt-2">
+                    Lakukan pembayaran DP atau pelunasan paket layanan secara praktis melalui dompet digital resmi di bawah ini, lalu kirim bukti transfer ke WhatsApp kami.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Kartu Pembayaran DANA -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-6 sm:p-7 border-2 border-ocean-500/30 dark:border-ocean-500/40 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-ocean-600 text-white font-extrabold text-xs tracking-wider uppercase">
+                                <i class="fa-solid fa-wallet"></i> DANA E-Wallet
+                            </span>
+                            <span class="text-xs font-bold text-ocean-600 dark:text-ocean-200">Terverifikasi</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-ocean-50/80 dark:bg-obsidian-950 border border-ocean-200/70 dark:border-white/10">
+                            <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 uppercase block">Nomor Akun DANA</span>
+                            <div class="flex items-center justify-between gap-2 mt-1">
+                                <span id="danaNumber" class="text-xl sm:text-2xl font-extrabold tracking-wide text-obsidian-950 dark:text-white">082178085543</span>
+                                <button type="button" onclick="copyPaymentNumber('082178085543', 'Nomor DANA')"
+                                    class="px-3.5 py-2 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-bold flex items-center gap-1.5 transition">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Salin</span>
+                                </button>
+                            </div>
+                            <p class="text-xs font-semibold text-ocean-700 dark:text-ocean-200 mt-2">
+                                Atas Nama: <strong class="text-obsidian-950 dark:text-white">Erika</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Kak%20Erika,%20saya%20sudah%20melakukan%20pembayaran%20via%20DANA%20(082178085543).%20Berikut%20bukti%20transfernya:" target="_blank" rel="noopener noreferrer"
+                        class="mt-5 w-full py-3 rounded-xl bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 hover:bg-ocean-700 dark:hover:bg-ocean-200 font-bold text-xs text-center flex items-center justify-center gap-2 transition">
+                        <i class="fa-brands fa-whatsapp text-base text-blush-400 dark:text-blush-600"></i>
+                        <span>Konfirmasi Pembayaran DANA</span>
+                    </a>
+                </div>
+
+                <!-- Kartu Pembayaran ShopeePay -->
+                <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-6 sm:p-7 border-2 border-blush-500/30 dark:border-blush-500/40 shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-blush-500 text-white font-extrabold text-xs tracking-wider uppercase">
+                                <i class="fa-solid fa-bag-shopping"></i> ShopeePay
+                            </span>
+                            <span class="text-xs font-bold text-blush-600 dark:text-blush-400">Terverifikasi</span>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-blush-50/80 dark:bg-obsidian-950 border border-blush-200/70 dark:border-white/10">
+                            <span class="text-[11px] font-semibold text-slate-500 dark:text-slate-400 uppercase block">Nomor Akun ShopeePay</span>
+                            <div class="flex items-center justify-between gap-2 mt-1">
+                                <span id="shopeeNumber" class="text-xl sm:text-2xl font-extrabold tracking-wide text-obsidian-950 dark:text-white">082181616912</span>
+                                <button type="button" onclick="copyPaymentNumber('082181616912', 'Nomor ShopeePay')"
+                                    class="px-3.5 py-2 rounded-xl bg-blush-500 hover:bg-blush-600 text-white text-xs font-bold flex items-center gap-1.5 transition">
+                                    <i class="fa-regular fa-copy"></i>
+                                    <span>Salin</span>
+                                </button>
+                            </div>
+                            <p class="text-xs font-semibold text-blush-600 dark:text-blush-300 mt-2">
+                                Atas Nama: <strong class="text-obsidian-950 dark:text-white">Erika</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/6282178085543?text=Halo%20Kak%20Erika,%20saya%20sudah%20melakukan%20pembayaran%20via%20ShopeePay%20(082181616912%20a.n.%20Erika).%20Berikut%20bukti%20transfernya:" target="_blank" rel="noopener noreferrer"
+                        class="mt-5 w-full py-3 rounded-xl bg-blush-500 hover:bg-blush-600 text-white font-bold text-xs text-center flex items-center justify-center gap-2 transition">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span>Konfirmasi Pembayaran ShopeePay</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Toast Notifikasi Salin Nomor -->
+            <div id="copyToast" class="hidden mt-4 text-center">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 text-xs font-bold shadow-lg">
+                    <i class="fa-solid fa-circle-check text-blush-400"></i>
+                    <span id="copyToastText">Nomor berhasil disalin!</span>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Kalkulator Simulasi ROI -->
+    <section id="kalkulator" class="py-16 bg-white dark:bg-obsidian-900 border-t border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl border border-slate-200 dark:border-white/10 overflow-hidden shadow-xl bg-slate-50 dark:bg-obsidian-950">
+                <div class="p-6 sm:p-8 bg-gradient-to-r from-obsidian-950 via-ocean-900 to-ocean-700 text-white">
+                    <span class="bg-blush-500 text-white text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">Simulasi Interaktif</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold mt-2.5">Kalkulator Proyeksi Omzet Kampanye Digital</h2>
+                    <p class="text-ocean-100 text-xs sm:text-sm mt-1">Sesuaikan anggaran iklan dan tingkat konversi untuk melihat estimasi hasil penjualan bisnis Anda.</p>
+                </div>
+
+                <div class="p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-5">
+                        <div>
+                            <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
+                                <label for="budgetRange" class="text-obsidian-900 dark:text-slate-200">Budget Iklan Bulanan</label>
+                                <span id="budgetVal" class="text-ocean-600 dark:text-blush-400">Rp 3.000.000</span>
+                            </div>
+                            <input type="range" id="budgetRange" min="500000" max="30000000" step="500000" value="3000000"
+                                class="w-full h-2 bg-slate-200 dark:bg-obsidian-800 rounded-lg appearance-none cursor-pointer accent-blush-500">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
+                                <label for="cpcRange" class="text-obsidian-900 dark:text-slate-200">Estimasi Biaya per Klik (CPC)</label>
+                                <span id="cpcVal" class="text-ocean-600 dark:text-blush-400">Rp 2.000</span>
+                            </div>
+                            <input type="range" id="cpcRange" min="500" max="10000" step="500" value="2000"
+                                class="w-full h-2 bg-slate-200 dark:bg-obsidian-800 rounded-lg appearance-none cursor-pointer accent-ocean-600">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
+                                <label for="crRange" class="text-obsidian-900 dark:text-slate-200">Conversion Rate Landing Page (%)</label>
+                                <span id="crVal" class="text-ocean-600 dark:text-blush-400">4.5%</span>
+                            </div>
+                            <input type="range" id="crRange" min="1" max="15" step="0.5" value="4.5"
+                                class="w-full h-2 bg-slate-200 dark:bg-obsidian-800 rounded-lg appearance-none cursor-pointer accent-blush-500">
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs sm:text-sm font-bold mb-1.5">
+                                <label for="aovRange" class="text-obsidian-900 dark:text-slate-200">Harga Rata-Rata Produk / Jasa</label>
+                                <span id="aovVal" class="text-ocean-600 dark:text-blush-400">Rp 250.000</span>
+                            </div>
+                            <input type="range" id="aovRange" min="50000" max="2000000" step="50000" value="250000"
+                                class="w-full h-2 bg-slate-200 dark:bg-obsidian-800 rounded-lg appearance-none cursor-pointer accent-ocean-600">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-white dark:bg-obsidian-900 rounded-2xl p-6 border border-slate-200 dark:border-white/10 space-y-4">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-blush-600 dark:text-blush-400 block">Estimasi Hasil Bulanan</span>
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="p-3.5 rounded-xl bg-ocean-50/70 dark:bg-obsidian-950 border border-ocean-100 dark:border-white/10">
+                                <span class="text-[11px] text-slate-500 dark:text-slate-400 block">Pengunjung Klik</span>
+                                <span id="resClicks" class="text-lg sm:text-xl font-extrabold text-obsidian-950 dark:text-white">1.500</span>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-blush-50/70 dark:bg-obsidian-950 border border-blush-100 dark:border-white/10">
+                                <span class="text-[11px] text-slate-500 dark:text-slate-400 block">Estimasi Pembeli</span>
+                                <span id="resSales" class="text-lg sm:text-xl font-extrabold text-blush-600 dark:text-blush-400">68</span>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-obsidian-950 text-white">
+                            <span class="text-[11px] text-ocean-200 block">Potensi Pendapatan Kotor</span>
+                            <span id="resRevenue" class="text-2xl font-extrabold text-white mt-0.5 block">Rp 17.000.000</span>
+                        </div>
+                        <div class="flex items-center justify-between pt-1 text-sm">
+                            <span class="font-semibold text-obsidian-800 dark:text-slate-300">Estimasi ROAS:</span>
+                            <span id="resRoas" class="font-extrabold text-ocean-700 dark:text-ocean-200 bg-ocean-100 dark:bg-ocean-900/60 px-3 py-1 rounded-lg">5.7x</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Formulir Konsultasi & Alamat Kantor Lengkap -->
+    <section id="konsultasi" class="py-16 lg:py-24 bg-slate-50/80 dark:bg-obsidian-950 border-t border-slate-200/80 dark:border-white/10 transition-colors duration-300">
+        <div id="kontak-kantor" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                
+                <!-- Informasi Kontak & Kantor -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div>
+                        <span class="text-blush-600 dark:text-blush-400 font-extrabold text-xs uppercase tracking-[0.2em]">Hubungi Kami</span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-obsidian-950 dark:text-white mt-2">
+                            Siap Mengembangkan <span class="font-serif italic text-ocean-600 dark:text-ocean-200">Bisnis Anda?</span>
+                        </h2>
+                        <p class="text-sm text-obsidian-800/75 dark:text-slate-300 mt-3 leading-relaxed">
+                            Konsultasikan kebutuhan pemasaran digital, pembuatan landing page, atau kampanye Google Ads Anda secara langsung bersama tim kami.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- WhatsApp Card -->
+                        <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20pemasaran%20digital." target="_blank" rel="noopener noreferrer"
+                            class="flex items-start gap-4 p-4 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-white/10 hover:border-blush-500 transition">
+                            <div class="w-11 h-11 rounded-xl bg-blush-500 text-white flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-blush-600 dark:text-blush-400 block">WhatsApp Fast Response</span>
+                                <span class="text-base font-extrabold text-obsidian-950 dark:text-white">0821-7808-5543</span>
+                                <span class="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">Klik untuk terhubung langsung ke WhatsApp</span>
+                            </div>
+                        </a>
+
+                        <!-- Gmail Card -->
+                        <a href="mailto:erikasimbolon455@gmail.com?subject=Konsultasi%20Pemasaran%20Digital"
+                            class="flex items-start gap-4 p-4 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-white/10 hover:border-ocean-500 transition">
+                            <div class="w-11 h-11 rounded-xl bg-ocean-600 text-white flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-ocean-600 dark:text-ocean-200 block">Email Resmi (Gmail)</span>
+                                <span class="text-sm sm:text-base font-extrabold text-obsidian-950 dark:text-white break-all">erikasimbolon455@gmail.com</span>
+                                <span class="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">Kirimkan detail penawaran atau kerja sama bisnis</span>
+                            </div>
+                        </a>
+
+                        <!-- Alamat Kantor Card -->
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-white/10">
+                            <div class="w-11 h-11 rounded-xl bg-obsidian-950 dark:bg-white text-white dark:text-obsidian-950 flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 block">Alamat Kantor</span>
+                                <span class="text-base font-extrabold text-obsidian-950 dark:text-white">Sunggal, Medan, Tahibonar</span>
+                                <span class="text-xs text-slate-500 dark:text-slate-400 block mt-0.5">Sumatera Utara, Indonesia &bull; Senin - Sabtu (09.00 - 18.00 WIB)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulir Konsultasi Terhubung WhatsApp -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white dark:bg-obsidian-900 rounded-3xl p-6 sm:p-9 border border-slate-200 dark:border-white/10 shadow-xl">
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-obsidian-950 dark:text-white">Formulir Konsultasi &amp; Pemesanan</h3>
+                        <p class="text-xs sm:text-sm text-obsidian-800/75 dark:text-slate-400 mt-1 mb-6">
+                            Isi data di bawah ini, pesan Anda akan otomatis diformat dan dikirim ke WhatsApp admin (<strong class="text-obsidian-950 dark:text-white">082178085543</strong>).
+                        </p>
+
+                        <form id="leadForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="nama" class="block text-xs font-bold uppercase tracking-wider text-obsidian-900 dark:text-slate-300 mb-1.5">Nama Lengkap *</label>
+                                    <input type="text" id="nama" required placeholder="Masukkan nama Anda"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-white/15 bg-slate-50 dark:bg-obsidian-950 text-obsidian-950 dark:text-white text-sm focus:ring-2 focus:ring-ocean-500 outline-none">
+                                </div>
+                                <div>
+                                    <label for="bisnis" class="block text-xs font-bold uppercase tracking-wider text-obsidian-900 dark:text-slate-300 mb-1.5">Nama Usaha / Brand *</label>
+                                    <input type="text" id="bisnis" required placeholder="Contoh: Skincare Glow Medan"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-white/15 bg-slate-50 dark:bg-obsidian-950 text-obsidian-950 dark:text-white text-sm focus:ring-2 focus:ring-ocean-500 outline-none">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="layananPilih" class="block text-xs font-bold uppercase tracking-wider text-obsidian-900 dark:text-slate-300 mb-1.5">Layanan yang Dibutuhkan</label>
+                                    <select id="layananPilih"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-white/15 bg-slate-50 dark:bg-obsidian-950 text-obsidian-950 dark:text-white text-sm focus:ring-2 focus:ring-ocean-500 outline-none">
+                                        <option value="Manajemen Google Ads (SEM)">Manajemen Google Ads (SEM)</option>
+                                        <option value="Pembuatan Landing Page CRO">Pembuatan Landing Page CRO</option>
+                                        <option value="Instagram & TikTok Ads">Instagram &amp; TikTok Ads</option>
+                                        <option value="Persuasive Copywriting & Branding">Persuasive Copywriting &amp; Branding</option>
+                                        <option value="Social Media Management">Social Media Management</option>
+                                        <option value="SEO & Optimasi Google Bisnis">SEO &amp; Optimasi Google Bisnis</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="metodeBayar" class="block text-xs font-bold uppercase tracking-wider text-obsidian-900 dark:text-slate-300 mb-1.5">Rencana Pembayaran</label>
+                                    <select id="metodeBayar"
+                                        class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-white/15 bg-slate-50 dark:bg-obsidian-950 text-obsidian-950 dark:text-white text-sm focus:ring-2 focus:ring-ocean-500 outline-none">
+                                        <option value="Konsultasi Dulu">Konsultasi Strategi Terlebih Dahulu</option>
+                                        <option value="DANA (082178085543)">DANA - 082178085543 (a.n. Erika)</option>
+                                        <option value="ShopeePay (082181616912)">ShopeePay - 082181616912 (a.n. Erika)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="pesan" class="block text-xs font-bold uppercase tracking-wider text-obsidian-900 dark:text-slate-300 mb-1.5">Detail Kebutuhan / Target Penjualan</label>
+                                <textarea id="pesan" rows="3" placeholder="Ceritakan singkat produk Anda atau target yang ingin dicapai..."
+                                    class="w-full px-4 py-3 rounded-xl border border-slate-300 dark:border-white/15 bg-slate-50 dark:bg-obsidian-950 text-obsidian-950 dark:text-white text-sm focus:ring-2 focus:ring-ocean-500 outline-none"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full bg-gradient-to-r from-ocean-700 to-blush-500 hover:from-ocean-800 hover:to-blush-600 text-white font-bold py-4 px-6 rounded-2xl shadow-lg shadow-blush-500/20 flex items-center justify-center gap-2.5 text-sm sm:text-base transition transform hover:-translate-y-0.5">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Kirim Pesan ke WhatsApp Sekarang</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-obsidian-950 text-white pt-12 pb-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-white/10">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-3">
+                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-ocean-600 to-blush-500 flex items-center justify-center text-white font-bold">
+                            <i class="fa-solid fa-bullhorn -rotate-12"></i>
+                        </div>
+                        <span class="font-extrabold text-xl tracking-tight">Aurelia<span class="text-blush-400">Digital</span></span>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed max-w-sm">
+                        Partner pemasaran digital yang berfokus pada pengembangan penawaran persuasif, landing page berkonversi tinggi, dan iklan Google Ads yang terukur.
+                    </p>
+                </div>
+
+                <div class="space-y-2 text-xs">
+                    <h4 class="font-extrabold uppercase tracking-wider text-ocean-200 mb-3">Kontak &amp; Kantor</h4>
+                    <p class="text-slate-300 flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-blush-400"></i>
+                        <span>Sunggal, Medan, Tahibonar</span>
+                    </p>
+                    <p class="text-slate-300 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-blush-400"></i>
+                        <a href="https://wa.me/6282178085543" target="_blank" rel="noopener noreferrer" class="hover:text-blush-400 transition">0821-7808-5543</a>
+                    </p>
+                    <p class="text-slate-300 flex items-center gap-2">
+                        <i class="fa-solid fa-envelope text-blush-400"></i>
+                        <a href="mailto:erikasimbolon455@gmail.com" class="hover:text-blush-400 transition">erikasimbolon455@gmail.com</a>
+                    </p>
+                </div>
+
+                <div class="space-y-2 text-xs">
+                    <h4 class="font-extrabold uppercase tracking-wider text-blush-400 mb-3">Pembayaran Online (a.n. Erika)</h4>
+                    <p class="text-slate-300">DANA: <strong class="text-white">082178085543</strong></p>
+                    <p class="text-slate-300">ShopeePay: <strong class="text-white">082181616912</strong></p>
+                    <p class="text-slate-400 text-[11px] pt-1">Harap konfirmasi bukti pembayaran melalui WhatsApp resmi kami.</p>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+                <p>&copy; 2026 Aurelia Digital Marketing Studio. All rights reserved.</p>
+                <p>Designed with <span class="text-blush-400">&hearts;</span> in Sunggal, Medan, Tahibonar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6282178085543?text=Halo%20Aurelia%20Digital,%20saya%20ingin%20konsultasi%20pemasaran%20digital." target="_blank" rel="noopener noreferrer"
+        aria-label="Chat WhatsApp 082178085543"
+        class="fixed bottom-5 right-5 z-50 bg-blush-500 hover:bg-blush-600 text-white px-4 py-3.5 rounded-full shadow-2xl shadow-blush-500/40 flex items-center gap-2.5 font-bold text-xs sm:text-sm transition transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span class="hidden sm:inline">Chat WA: 0821-7808-5543</span>
+    </a>
+
+    <!-- JavaScript Interaktif -->
+    <script>
+        // Fungsi Salin Nomor Pembayaran (DANA / ShopeePay)
+        function copyPaymentNumber(numberText, labelName) {
+            const tempInput = document.createElement('input');
+            tempInput.value = numberText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const toast = document.getElementById('copyToast');
+            const toastText = document.getElementById('copyToastText');
+            toastText.textContent = `${labelName} (${numberText} a.n. Erika) berhasil disalin!`;
+            toast.classList.remove('hidden');
+
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Toggle Mode Terang & Gelap
+            const themeToggleBtn = document.getElementById('themeToggle');
+            themeToggleBtn.addEventListener('click', () => {
+                const isDark = document.documentElement.classList.toggle('dark');
+                localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            });
+
+            // Toggle Menu Mobile
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Tutup Menu Mobile saat Link Diklik
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Kalkulator ROI Interaktif
+            const budgetRange = document.getElementById('budgetRange');
+            const cpcRange = document.getElementById('cpcRange');
+            const crRange = document.getElementById('crRange');
+            const aovRange = document.getElementById('aovRange');
+
+            const formatRupiah = (angka) => {
+                return new Intl.NumberFormat('id-ID', {
+                    style: 'currency',
+                    currency: 'IDR',
+                    minimumFractionDigits: 0
+                }).format(angka);
+            };
+
+            const updateCalculator = () => {
+                const budget = parseFloat(budgetRange.value);
+                const cpc = parseFloat(cpcRange.value);
+                const cr = parseFloat(crRange.value) / 100;
+                const aov = parseFloat(aovRange.value);
+
+                document.getElementById('budgetVal').textContent = formatRupiah(budget);
+                document.getElementById('cpcVal').textContent = formatRupiah(cpc);
+                document.getElementById('crVal').textContent = (cr * 100).toFixed(1) + '%';
+                document.getElementById('aovVal').textContent = formatRupiah(aov);
+
+                const clicks = Math.floor(budget / cpc);
+                const sales = Math.max(1, Math.round(clicks * cr));
+                const revenue = sales * aov;
+                const roas = (revenue / budget).toFixed(1);
+
+                document.getElementById('resClicks').textContent = clicks.toLocaleString('id-ID');
+                document.getElementById('resSales').textContent = sales.toLocaleString('id-ID');
+                document.getElementById('resRevenue').textContent = formatRupiah(revenue);
+                document.getElementById('resRoas').textContent = roas + 'x';
+            };
+
+            [budgetRange, cpcRange, crRange, aovRange].forEach(el => {
+                el.addEventListener('input', updateCalculator);
+            });
+            updateCalculator();
+
+            // Form Submit Langsung Terhubung ke WhatsApp 082178085543
+            const leadForm = document.getElementById('leadForm');
+            leadForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const nama = document.getElementById('nama').value.trim();
+                const bisnis = document.getElementById('bisnis').value.trim();
+                const layanan = document.getElementById('layananPilih').value;
+                const bayar = document.getElementById('metodeBayar').value;
+                const pesan = document.getElementById('pesan').value.trim() || '-';
+
+                const waText = `Halo Aurelia Digital,%0A%0ASaya ingin konsultasi / memesan layanan pemasaran digital:%0A• *Nama:* ${encodeURIComponent(nama)}%0A• *Nama Usaha:* ${encodeURIComponent(bisnis)}%0A• *Layanan:* ${encodeURIComponent(layanan)}%0A• *Rencana Pembayaran:* ${encodeURIComponent(bayar)}%0A• *Catatan:* ${encodeURIComponent(pesan)}`;
+
+                window.open(`https://wa.me/6282178085543?text=${waText}`, '_blank', 'noopener,noreferrer');
+            });
+        });
+    </script>
+</body>
+</html>
